@@ -3,8 +3,7 @@
 </p>
 
 <p align="center">
-<img width="600" alt="Screenshot_2026-12-03-12-12-40-569_air com lunime gachalife" src="https://github.com/user-attachments/assets/81e7cf09-f6e7-4622-a02a-a01ef6bb76f6" />
-
+<img width="600" alt="Screenshot_2026-12-03-12-15-13-808_air com lunime gachalife" src="https://github.com/user-attachments/assets/82836b81-c2b8-48c8-a218-25b864b00ae0" />
 
 
 <p align="center">
